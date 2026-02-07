@@ -17,7 +17,7 @@ class MyMovies extends StatelessWidget {
     );
 
     return MaterialApp(
-      debugShowCheckedModeBanner: false,
+      debugShowCheckedModeBanner: true,
       title: 'My Movies',
       theme: ThemeData(
         useMaterial3: true,
